@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hamza Yassouf — Junior SOC Analyst · Cybersecurity</title>
-<meta name="description" content="Hamza Yassouf — Quereinsteiger in die Cybersecurity mit Fokus auf Blue Team und SOC. CCNA, TryHackMe, Google-Cybersecurity-Zertifikate. Sucht eine Einstiegsstelle als Junior SOC Analyst.">
+<meta name="description" content="Hamza Yassouf — career changer in cybersecurity, focused on the blue team and SOC. CCNA, TryHackMe, Google cybersecurity certificates. Looking for an entry-level role as a Junior SOC Analyst.">
 <meta name="author" content="Hamza Yassouf">
 <meta name="keywords" content="Hamza Yassouf, SOC Analyst, Junior SOC Analyst, Blue Team, Cybersecurity, Regensburg, CCNA, TryHackMe, IT-Security">
 <meta name="robots" content="index, follow">
@@ -12,15 +12,15 @@
 <!-- Open Graph (LinkedIn, Facebook, WhatsApp preview) -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hamza Yassouf — Junior SOC Analyst">
-<meta property="og:description" content="Quereinsteiger · Blue Team / SOC · CCNA · TryHackMe · sucht Einstieg als Junior SOC Analyst.">
-<meta property="og:locale" content="de_DE">
+<meta property="og:description" content="Career changer · Blue Team / SOC · CCNA · TryHackMe · looking for a Junior SOC Analyst role.">
+<meta property="og:locale" content="en_US">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hamza Yassouf — Junior SOC Analyst">
-<meta name="twitter:description" content="Quereinsteiger · Blue Team / SOC · CCNA · TryHackMe">
+<meta name="twitter:description" content="Career changer · Blue Team / SOC · CCNA · TryHackMe">
 
-<!-- Favicon (SVG inline: grünes Terminal-Symbol) -->
+<!-- Favicon (inline SVG: green terminal icon) -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230a0e0a'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='58' font-weight='bold' fill='%2300ff8c' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -78,16 +78,6 @@
   nav ul { display: flex; gap: 20px; list-style: none; flex-wrap: wrap; }
   nav a { color: var(--text); text-decoration: none; font-size: 13px; transition: color .2s; }
   nav a:hover { color: var(--green); }
-  .lang-toggle {
-    display: flex; gap: 4px;
-    border: 1px solid var(--border);
-    padding: 2px;
-  }
-  .lang-toggle button {
-    background: transparent; border: none; color: var(--muted); padding: 4px 10px;
-    font-family: inherit; font-size: 12px; cursor: pointer; transition: all .2s;
-  }
-  .lang-toggle button.active { background: var(--green); color: var(--bg); font-weight: 700; }
 
   /* HERO */
   .hero { padding: 120px 0 100px; position: relative; }
@@ -221,29 +211,25 @@
   <div class="wrap">
     <div class="logo">hamza@sec:~$</div>
     <ul>
-      <li><a href="#about" data-i18n="nav_about">Über mich</a></li>
-      <li><a href="#certs" data-i18n="nav_certs">Zertifikate</a></li>
-      <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
-      <li><a href="#projects" data-i18n="nav_projects">Projekte</a></li>
-      <li><a href="#contact" data-i18n="nav_contact">Kontakt</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#certs">Certificates</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
-    <div class="lang-toggle">
-      <button class="active" onclick="setLang('de')">DE</button>
-      <button onclick="setLang('en')">EN</button>
-    </div>
   </div>
 </nav>
 
 <header class="hero">
   <div class="wrap">
-    <div class="prompt" data-i18n="hero_prompt">Initialisiere Profil...</div>
+    <div class="prompt">Initializing profile...</div>
     <h1>
-      <span data-i18n="hero_name">Hamza Yassouf</span><span class="cursor"></span>
+      <span>Hamza Yassouf</span><span class="cursor"></span>
     </h1>
-    <div class="role" data-i18n="hero_role">whoami · junior soc analyst</div>
-    <p class="tagline" data-i18n="hero_tagline">Quereinsteiger mit Fokus auf Blue Team: Logs analysieren, Angriffe erkennen, Vorfälle sauber dokumentieren. Auf der Suche nach einer Einstiegsstelle als Junior SOC Analyst — vor Ort oder remote.</p>
+    <div class="role">whoami · junior soc analyst</div>
+    <p class="tagline">Career-changer focused on the blue team: analysing logs, detecting attacks and documenting incidents clearly. Looking for an entry-level role as a Junior SOC Analyst — on-site or remote.</p>
     <div class="cta">
-      <a href="#contact" class="btn" data-i18n="hero_cta1">./kontakt_aufnehmen.sh</a>
+      <a href="#contact" class="btn">./get_in_touch.sh</a>
       <a href="https://github.com/hamzayassouf" class="btn secondary" target="_blank" rel="noopener">github.com/hamzayassouf</a>
     </div>
   </div>
@@ -251,32 +237,32 @@
 
 <section id="about" class="about">
   <div class="wrap">
-    <div class="section-label" data-i18n="about_label">01 · über mich</div>
-    <h2 data-i18n="about_title">cat /etc/about.md</h2>
+    <div class="section-label">01 · about</div>
+    <h2>cat /etc/about.md</h2>
     <div class="about-grid">
       <div>
-        <p data-i18n="about_p1">Ich bin Hamza, 30 Jahre alt und lebe in Regensburg. Vor meinem IT-Einstieg habe ich fast vier Jahre lang mein eigenes Reinigungsunternehmen geführt, davor war ich Betonpumpenmaschinist. Außerdem habe ich mehrere Jahre als Dolmetscher Arabisch–Deutsch für die Bundespolizei gearbeitet.</p>
-        <p data-i18n="about_p2">Seit Mai 2024 habe ich den Fokus komplett gedreht: Cisco CCNA, drei Google-IT-Zertifikate und im April 2026 der TryHackMe Pre Security Learning Path. Mein Ziel ist klar — der Einstieg als Junior SOC Analyst im Blue Team. Meine Fortschritte dokumentiere ich laufend als Projekte und Write-ups auf GitHub.</p>
-        <p data-i18n="about_p3">Was mich antreibt: Systeme verstehen, Auffälligkeiten erkennen, Angriffe stoppen. Und zwar gründlich — dieselbe Sorgfalt, die ich aus Handwerk und Selbstständigkeit mitbringe.</p>
+        <p>I'm Hamza, 30, based in Regensburg. Before I moved into IT I ran my own cleaning company for almost four years, and before that I worked as a concrete pump operator. I also spent several years as an Arabic–German interpreter for the German Federal Police.</p>
+        <p>Since May 2024 I've fully shifted gears: Cisco CCNA, three Google IT certificates and — as of April 2026 — the TryHackMe Pre Security Learning Path. The goal is clear: an entry-level role as a Junior SOC Analyst on a blue team. I document my progress as projects and write-ups on GitHub.</p>
+        <p>What drives me: understanding systems, spotting anomalies, stopping attacks. Thoroughly — the same care I picked up in trades and running a business.</p>
       </div>
       <aside class="stats">
-        <div class="stats-title" data-i18n="stats_title">// quick_stats</div>
+        <div class="stats-title">// quick_stats</div>
         <div class="stats-grid">
           <div>
             <div class="stat-num">19h+</div>
-            <div class="stat-label" data-i18n="stat1">TryHackMe Lab-Stunden</div>
+            <div class="stat-label">TryHackMe lab hours</div>
           </div>
           <div>
             <div class="stat-num">6</div>
-            <div class="stat-label" data-i18n="stat2">aktive Zertifikate</div>
+            <div class="stat-label">active certificates</div>
           </div>
           <div>
             <div class="stat-num">10+</div>
-            <div class="stat-label" data-i18n="stat3">Jahre Berufserfahrung</div>
+            <div class="stat-label">years work experience</div>
           </div>
           <div>
             <div class="stat-num">3</div>
-            <div class="stat-label" data-i18n="stat4">Sprachen</div>
+            <div class="stat-label">languages</div>
           </div>
         </div>
       </aside>
@@ -286,8 +272,8 @@
 
 <section id="certs">
   <div class="wrap">
-    <div class="section-label" data-i18n="certs_label">02 · credentials</div>
-    <h2 data-i18n="certs_title">ls -la ~/certifications/</h2>
+    <div class="section-label">02 · credentials</div>
+    <h2>ls -la ~/certifications/</h2>
     <div class="cert-grid">
       <div class="cert">
         <div class="cert-issuer">Cisco Networking Academy</div>
@@ -296,7 +282,7 @@
       </div>
       <div class="cert">
         <div class="cert-issuer">TryHackMe</div>
-        <div class="cert-title" data-i18n="cert_thm">Pre Security Learning Path</div>
+        <div class="cert-title">Pre Security Learning Path</div>
         <div class="cert-date">21.04.2026 · THM-VRVDQF8VR1 · 19h 10m</div>
       </div>
       <div class="cert">
@@ -316,8 +302,8 @@
       </div>
       <div class="cert active">
         <div class="cert-issuer">TryHackMe</div>
-        <div class="cert-title" data-i18n="cert_jrpt">Jr Penetration Tester Path</div>
-        <div class="cert-date" data-i18n="cert_ongoing">läuft · ~40% abgeschlossen</div>
+        <div class="cert-title">Jr Penetration Tester Path</div>
+        <div class="cert-date">in progress · ~40% complete</div>
       </div>
     </div>
   </div>
@@ -325,11 +311,11 @@
 
 <section id="skills">
   <div class="wrap">
-    <div class="section-label" data-i18n="skills_label">03 · capabilities</div>
-    <h2 data-i18n="skills_title">./show_skills --verbose</h2>
+    <div class="section-label">03 · capabilities</div>
+    <h2>./show_skills --verbose</h2>
     <div class="skills-grid">
       <div class="skill-cat">
-        <h3 data-i18n="skill_net">networking</h3>
+        <h3>networking</h3>
         <ul class="skill-list">
           <li>TCP/IP, Subnetting, VLSM</li>
           <li>Routing (OSPF, EIGRP, BGP basics)</li>
@@ -339,32 +325,32 @@
         </ul>
       </div>
       <div class="skill-cat">
-        <h3 data-i18n="skill_sec">security</h3>
+        <h3>security</h3>
         <ul class="skill-list">
           <li>Reconnaissance, Nmap, Gobuster</li>
           <li>Wireshark, Traffic Analysis</li>
-          <li>Metasploit (Grundlagen)</li>
-          <li>Burp Suite (Grundlagen)</li>
+          <li>Metasploit (basics)</li>
+          <li>Burp Suite (basics)</li>
           <li>OWASP Top 10</li>
         </ul>
       </div>
       <div class="skill-cat">
-        <h3 data-i18n="skill_sys">systems</h3>
+        <h3>systems</h3>
         <ul class="skill-list">
           <li>Kali Linux, Ubuntu</li>
           <li>Windows Server, Active Directory</li>
           <li>VirtualBox, VMware</li>
-          <li>Docker (Grundlagen)</li>
+          <li>Docker (basics)</li>
           <li>Git / GitHub</li>
         </ul>
       </div>
       <div class="skill-cat">
-        <h3 data-i18n="skill_script">scripting</h3>
+        <h3>scripting</h3>
         <ul class="skill-list">
           <li>Bash</li>
-          <li>Python (Grundlagen)</li>
-          <li>PowerShell (Grundlagen)</li>
-          <li data-i18n="skill_langs">Sprachen: Deutsch (C1), Englisch (B2), Arabisch (Muttersprache)</li>
+          <li>Python (basics)</li>
+          <li>PowerShell (basics)</li>
+          <li>Languages: German (C1), English (B2), Arabic (native)</li>
         </ul>
       </div>
     </div>
@@ -373,26 +359,27 @@
 
 <section id="projects">
   <div class="wrap">
-    <div class="section-label" data-i18n="projects_label">04 · projekte</div>
-    <h2 data-i18n="projects_title">ls ~/projects/</h2>
+    <div class="section-label">04 · projects</div>
+    <h2>ls ~/projects/</h2>
     <div class="cert-grid">
       <div class="cert">
         <div class="cert-issuer">Python · Telegram · OSINT</div>
         <div class="cert-title">Breach Monitor Bot</div>
-        <div class="cert-date" data-i18n="proj_bot">Telegram-Bot, der prüft, ob eine E-Mail-Adresse in bekannten Datenlecks auftaucht, und bei neuen Leaks warnt.</div>
+        <div class="cert-date">Telegram bot that checks whether an email address appears in known data breaches and alerts on new leaks.</div>
         <div class="cert-date"><a href="https://github.com/hamzayassouf/breach-monitor-bot" target="_blank" rel="noopener" style="color: var(--cyan); text-decoration: none;">→ GitHub</a></div>
       </div>
       <div class="cert active">
         <div class="cert-issuer">TryHackMe · SOC</div>
         <div class="cert-title">TryHackMe Write-ups</div>
-        <div class="cert-date" data-i18n="proj_thm">Dokumentation gelöster Räume: Vorgehen, Werkzeuge, Erkenntnisse.</div>
-        <div class="cert-date" data-i18n="proj_wip">in Arbeit</div>
+        <div class="cert-date">Documentation of solved rooms: approach, tools, lessons learned.</div>
+        <div class="cert-date">ongoing</div>
+        <div class="cert-date"><a href="https://github.com/hamzayassouf/tryhackme-writeups" target="_blank" rel="noopener" style="color: var(--cyan); text-decoration: none;">→ GitHub</a></div>
       </div>
       <div class="cert active">
         <div class="cert-issuer">pfSense · SIEM · Logs</div>
         <div class="cert-title">Home-SOC Lab</div>
-        <div class="cert-date" data-i18n="proj_soc">Eigenes Labor: Logs sammeln, Erkennungsregeln schreiben, Angriffe simulieren und aufspüren.</div>
-        <div class="cert-date" data-i18n="proj_planned">geplant</div>
+        <div class="cert-date">Personal lab: collect logs, write detection rules, simulate attacks and hunt them down.</div>
+        <div class="cert-date">planned</div>
       </div>
     </div>
   </div>
@@ -400,10 +387,10 @@
 
 <section id="contact">
   <div class="wrap">
-    <div class="section-label" data-i18n="contact_label">05 · connect</div>
-    <h2 data-i18n="contact_title">echo "let's talk"</h2>
+    <div class="section-label">05 · connect</div>
+    <h2>echo "let's talk"</h2>
     <div class="contact-box">
-      <p data-i18n="contact_text">Du suchst einen motivierten Junior SOC Analyst oder willst dich einfach vernetzen? Ich freue mich über jede Nachricht.</p>
+      <p>Looking for a motivated Junior SOC Analyst, or just want to connect? Drop me a line.</p>
       <div class="contact-links">
         <a href="mailto:hy.yassouf@gmail.com">✉ hy.yassouf@gmail.com</a>
         <a href="https://github.com/hamzayassouf" target="_blank" rel="noopener">⌘ GitHub</a>
@@ -416,81 +403,8 @@
 
 <footer>
   <div class="wrap">
-    <span data-i18n="footer">Built with coffee and curl · Hamza Yassouf © 2026</span>
+    <span>Built with coffee and curl · Hamza Yassouf © 2026</span>
   </div>
 </footer>
-
-<script>
-  const translations = {
-    de: {
-      nav_about: "Über mich", nav_certs: "Zertifikate", nav_skills: "Skills", nav_projects: "Projekte", nav_contact: "Kontakt",
-      hero_prompt: "Initialisiere Profil...",
-      hero_name: "Hamza Yassouf",
-      hero_role: "whoami · junior soc analyst",
-      hero_tagline: "Quereinsteiger mit Fokus auf Blue Team: Logs analysieren, Angriffe erkennen, Vorfälle sauber dokumentieren. Auf der Suche nach einer Einstiegsstelle als Junior SOC Analyst — vor Ort oder remote.",
-      hero_cta1: "./kontakt_aufnehmen.sh",
-      about_label: "01 · über mich",
-      about_title: "cat /etc/about.md",
-      about_p1: "Ich bin Hamza, 30 Jahre alt und lebe in Regensburg. Vor meinem IT-Einstieg habe ich fast vier Jahre lang mein eigenes Reinigungsunternehmen geführt, davor war ich Betonpumpenmaschinist. Außerdem habe ich mehrere Jahre als Dolmetscher Arabisch–Deutsch für die Bundespolizei gearbeitet.",
-      about_p2: "Seit Mai 2024 habe ich den Fokus komplett gedreht: Cisco CCNA, drei Google-IT-Zertifikate und im April 2026 der TryHackMe Pre Security Learning Path. Mein Ziel ist klar — der Einstieg als Junior SOC Analyst im Blue Team. Meine Fortschritte dokumentiere ich laufend als Projekte und Write-ups auf GitHub.",
-      about_p3: "Was mich antreibt: Systeme verstehen, Auffälligkeiten erkennen, Angriffe stoppen. Und zwar gründlich — dieselbe Sorgfalt, die ich aus Handwerk und Selbstständigkeit mitbringe.",
-      stats_title: "// quick_stats",
-      stat1: "TryHackMe Lab-Stunden", stat2: "aktive Zertifikate", stat3: "Jahre Berufserfahrung", stat4: "Sprachen",
-      certs_label: "02 · credentials", certs_title: "ls -la ~/certifications/",
-      cert_thm: "Pre Security Learning Path", cert_jrpt: "Jr Penetration Tester Path", cert_ongoing: "läuft · ~40% abgeschlossen",
-      skills_label: "03 · fähigkeiten", skills_title: "./show_skills --verbose",
-      skill_net: "networking", skill_sec: "security", skill_sys: "systems", skill_script: "scripting",
-      skill_langs: "Sprachen: Deutsch (C1), Englisch (B2), Arabisch (Muttersprache)",
-      contact_label: "05 · kontakt", contact_title: 'echo "reden wir"',
-      contact_text: "Du suchst einen motivierten Junior SOC Analyst oder willst dich einfach vernetzen? Ich freue mich über jede Nachricht.",
-      footer: "Built with coffee and curl · Hamza Yassouf © 2026",
-      projects_label: "04 · projekte", projects_title: "ls ~/projects/",
-      proj_bot: "Telegram-Bot, der prüft, ob eine E-Mail-Adresse in bekannten Datenlecks auftaucht, und bei neuen Leaks warnt.",
-      proj_thm: "Dokumentation gelöster Räume: Vorgehen, Werkzeuge, Erkenntnisse.",
-      proj_soc: "Eigenes Labor: Logs sammeln, Erkennungsregeln schreiben, Angriffe simulieren und aufspüren.",
-      proj_wip: "in Arbeit", proj_planned: "geplant"
-    },
-    en: {
-      nav_about: "About", nav_certs: "Certificates", nav_skills: "Skills", nav_projects: "Projects", nav_contact: "Contact",
-      hero_prompt: "Initializing profile...",
-      hero_name: "Hamza Yassouf",
-      hero_role: "whoami · junior soc analyst",
-      hero_tagline: "Career-changer focused on the blue team: analysing logs, detecting attacks and documenting incidents clearly. Looking for an entry-level role as a Junior SOC Analyst — on-site or remote.",
-      hero_cta1: "./get_in_touch.sh",
-      about_label: "01 · about",
-      about_title: "cat /etc/about.md",
-      about_p1: "I'm Hamza, 30, based in Regensburg. Before I moved into IT I ran my own cleaning company for almost four years, and before that I worked as a concrete pump operator. I also spent several years as an Arabic–German interpreter for the German Federal Police.",
-      about_p2: "Since May 2024 I've fully shifted gears: Cisco CCNA, three Google IT certificates and — as of April 2026 — the TryHackMe Pre Security Learning Path. The goal is clear: an entry-level role as a Junior SOC Analyst on a blue team. I document my progress as projects and write-ups on GitHub.",
-      about_p3: "What drives me: understanding systems, spotting anomalies, stopping attacks. Thoroughly — the same care I picked up in trades and running a business.",
-      stats_title: "// quick_stats",
-      stat1: "TryHackMe lab hours", stat2: "active certificates", stat3: "years work experience", stat4: "languages",
-      certs_label: "02 · credentials", certs_title: "ls -la ~/certifications/",
-      cert_thm: "Pre Security Learning Path", cert_jrpt: "Jr Penetration Tester Path", cert_ongoing: "in progress · ~40% complete",
-      skills_label: "03 · capabilities", skills_title: "./show_skills --verbose",
-      skill_net: "networking", skill_sec: "security", skill_sys: "systems", skill_script: "scripting",
-      skill_langs: "Languages: German (C1), English (B2), Arabic (native)",
-      contact_label: "05 · connect", contact_title: 'echo "let\'s talk"',
-      contact_text: "Looking for a motivated Junior SOC Analyst, or just want to connect? Drop me a line.",
-      footer: "Built with coffee and curl · Hamza Yassouf © 2026",
-      projects_label: "04 · projects", projects_title: "ls ~/projects/",
-      proj_bot: "Telegram bot that checks whether an email address appears in known data breaches and alerts on new leaks.",
-      proj_thm: "Documentation of solved rooms: approach, tools, lessons learned.",
-      proj_soc: "Personal lab: collect logs, write detection rules, simulate attacks and hunt them down.",
-      proj_wip: "in progress", proj_planned: "planned"
-    }
-  };
-  function setLang(lang) {
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.dataset.i18n;
-      if (translations[lang][key]) el.textContent = translations[lang][key];
-    });
-    document.documentElement.lang = lang;
-    document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.remove('active'));
-    event && event.target && event.target.classList.add('active');
-    document.querySelectorAll('.lang-toggle button').forEach(b => {
-      if (b.textContent.toLowerCase() === lang) b.classList.add('active');
-    });
-  }
-</script>
 </body>
 </html>

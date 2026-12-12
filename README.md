@@ -1,4 +1,4 @@
 # hamzayassouf.github.io
-Persönliches Portfolio — Hamza Yassouf, angehender Junior SOC Analyst (Blue Team).
+Personal portfolio of Hamza Yassouf, aspiring Junior SOC Analyst (Blue Team).
 
 Live: https://hamzayassouf.github.io
